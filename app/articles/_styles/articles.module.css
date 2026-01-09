@@ -1,0 +1,45 @@
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  position: relative;
+}
+
+.stickyHeader {
+  position: sticky;
+  top: 0px;
+  background-color: black;
+}
+
+.title {
+  font-size: 32px;
+  font-weight: 700;
+  padding-inline: 24px;
+  padding-block: 24px;
+}
+
+.list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+
+.card {
+  padding: 20px;
+  border-radius: 12px;
+  background-color: #fff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.articleTitle {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: black;
+}
+
+.body {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #555;
+}
